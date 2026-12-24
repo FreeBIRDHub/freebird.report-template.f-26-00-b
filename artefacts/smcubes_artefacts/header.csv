@@ -1,0 +1,8 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_26.00.b_X0010,F_26.00.b,X,0010,Loans and advances with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_X0030,F_26.00.b,X,0030,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_X0040,F_26.00.b,X,0040,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_X0060,F_26.00.b,X,0060,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_X0070,F_26.00.b,X,0070,of which: Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_X0090,F_26.00.b,X,0090,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.b_Y0130,F_26.00.b,Y,0130,Gross carrying amount of non-performing forborne loans and advances that failed to meet the non-performing exit criteria,2026-03-01,9999-12-31
